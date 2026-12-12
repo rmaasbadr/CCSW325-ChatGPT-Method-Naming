@@ -8,7 +8,13 @@ This study compares the names ChatGPT suggests for the same Java and Python meth
 
 - [Dataset](dataset/CCSW325_Method_Dataset.xlsx) contains source URLs, original names, paired code inputs and recorded predictions.
 - [Prompts](prompts/prompts.txt) shows the input format for each condition. The instruction is identical in both.
-- Planned additions include verified team ratings and analysis scripts. This release supports the prediction stage only.
+- [Evaluation workbook](evaluation/Method_Review_Rated.xlsx) contains 60 suggestions with five ratings each, the condition assignments and summary results. Analysis scripts are pending.
+
+## Notes on reproducing the results
+
+The workbook is preserved as supplied. Its exact-match calculation ignores case and underscores. Its note about a possible J04 mismatch refers to an earlier dataset. The dataset here agrees with the workbook.
+
+Five pairs have identical suggested names under both conditions but opposite condition assignments in the earlier scoring key and this workbook (R03/R50, R07/R54, R09/R56, R11/R58 and R13/R60). Only R13/R60 have different mean ratings (1.00 and 1.20). The workbook assigns R13 to the with-comments condition. Verify this assignment against the original review order before treating condition averages as final.
 
 ## Repeat the naming task
 
