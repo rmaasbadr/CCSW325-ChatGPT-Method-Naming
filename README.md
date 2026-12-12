@@ -8,7 +8,27 @@ This study compares the names ChatGPT suggests for the same Java and Python meth
 
 - [Dataset](dataset/CCSW325_Method_Dataset.xlsx) contains source URLs, original names, paired code inputs and recorded predictions.
 - [Prompts](prompts/prompts.txt) shows the input format for each condition. The instruction is identical in both.
-- [Evaluation workbook](evaluation/Method_Review_Rated.xlsx) contains 60 suggestions with five ratings each, the condition assignments and summary results. Analysis scripts are pending.
+- [Evaluation workbook](evaluation/Method_Review_Rated.xlsx) contains 60 suggestions with five ratings each, the condition assignments and summary results. [MethodStudy.java](scripts/MethodStudy.java) reproduces the scores from the two workbooks.
+
+## Run the analysis
+
+Download and extract this repository. From its root folder, run with JDK 21. No external dependencies or API key are needed.
+
+```sh
+java scripts/MethodStudy.java
+```
+
+The program reads the supplied workbook layouts and writes or replaces `method_scores.csv` in the current directory. It prints Java, Python and combined averages for each condition. It scores recorded predictions offline and checks available cached EM and F1 values. It does not request new predictions.
+
+## Live demo
+
+```sh
+java scripts/MethodStudy.java countMatches countCharOccurrences
+```
+
+The names share one word, count, out of two original and three predicted words. EM is 0 and F1 is 2 × 1 / (2 + 3) = 0.40.
+
+Normalized exact matches receive F1 = 1. Otherwise the script splits camelCase and snake_case, lowercases the words and uses sets of distinct words. Group F1 is the mean of individual F1 scores. The rating column averages five scores per suggestion using the supplied Key sheet.
 
 ## Notes on reproducing the results
 
