@@ -1,0 +1,15 @@
+Replace each bracketed line with the indicated code. Send each block separately, without its heading.
+
+1. WITH COMMENTS
+
+[Paste the With comments cell here]
+
+Read the method below and suggest one concise, descriptive name that reflects what the method does. Follow the naming conventions of the programming language used. The placeholder targetMethod hides the original name. Return only the suggested name.
+
+2. WITHOUT COMMENTS
+
+[Paste the Without comments cell here]
+
+Read the method below and suggest one concise, descriptive name that reflects what the method does. Follow the naming conventions of the programming language used. The placeholder targetMethod hides the original name. Return only the suggested name.
+
+
